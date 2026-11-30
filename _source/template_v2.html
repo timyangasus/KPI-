@@ -167,7 +167,7 @@ h3{font-size:19px;color:var(--navy);margin:0}
 
 
 /* flow format */
-.fsec{margin-top:26px}
+.fsec{margin:26px 0 34px}
 .fsec-head{margin:0 4px 12px}
 .fsec-head h3{font-size:22px}
 .fsec-head p{margin:4px 0 0;color:var(--ink-2);font-size:15px}
@@ -287,7 +287,34 @@ footer{padding:40px 0 40px;font-size:12.5px;color:var(--ink-3);text-align:center
 <!-- ===== 1. All in AI ===== -->
 <section class="block" id="ai">
   <div class="banner b1"><div class="sec-tag">重點一｜ALL IN AI</div><h2>我用 AI 做了什麼、解了 BU 哪些老問題</h2></div>
-  <p class="ai-intro glass">過去遇到斷線、弱訊號或重連，PM、RD 得沿著 Figma 箭頭逐張核對，我也要反覆補圖、改頁碼。今年我用 Claude 建立<b>可編號、跳頁、切換情境的動態 Flow</b>，讓 PM、RD 在開發前直接試走並確認規格。</p>
+  <p class="ai-intro glass">過去專案開發，會遇到不同的情境與錯誤狀態，PM、RD 得沿著 Figma 箭頭逐張核對，我也要反覆補圖、改頁碼。今年我用 Claude 建立<b>可編號、跳頁、切換情境的動態 Flow</b>，讓 PM、RD 在開發前直接試走並確認規格。</p>
+  <div class="fsec" id="flow-format">
+    <div class="fsec-head"><h3>建立系統化的動態 Flow 格式</h3><p>取代滿版箭頭的靜態流程圖，AiMesh Diagnostic、QIS、Floor Plan Web、Site Manager 共用。</p></div>
+    <div class="fcmp">
+      <div class="fbox glass old">
+        <div class="lab"><span>過去｜Figma 靜態 UE Flow</span><span class="pill warn">AiMesh Diagnostic</span></div>
+        <div class="shot"><img src="{{flow-figma}}" alt="AiMesh Diagnostic 的 Figma 靜態流程，頁面之間有大量交錯箭頭"></div>
+        <ul>
+          <li>箭頭交錯，難看出正確路徑</li>
+          <li>多情境要複製多張圖，頁碼手動維護易出錯</li>
+        </ul>
+      </div>
+      <div class="fbox glass new">
+        <div class="lab"><span>現在｜Claude 動態 Flow 格式</span><span class="pill ok">可直接操作</span></div>
+        <div class="shot"><img src="{{flow-demo}}" alt="AiMesh Diagnostic 動態原型：上方頁碼選單與說明，右下流程判斷面板"></div>
+        <ul>
+          <li>頁碼選單一點就跳到該頁</li>
+          <li>同一頁切換情境，頁碼與規格一一對應</li>
+        </ul>
+      </div>
+    </div>
+    <div class="ffeat">
+      <div class="ff glass"><span class="ic">1_020</span><b>頁面編號</b><span>依流程分段編碼，PM、RD 用同一套頁碼溝通</span></div>
+      <div class="ff glass"><span class="ic">跳轉</span><b>快速查看各頁</b><span>一鍵跳到任一頁，評審不用從頭點</span></div>
+      <div class="ff glass"><span class="ic">判斷</span><b>同頁多情境</b><span>選一下就走不同分支，不必重畫</span></div>
+      <div class="ff glass"><span class="ic">說明</span><b>每頁自帶說明</b><span>說明列寫清楚這一頁的行為</span></div>
+    </div>
+  </div>
   <div class="ai-head"><div>AI 做了什麼</div><div>解了 BU 過去無解的問題</div><div>產能變化</div><div>幫大家提升了什麼</div></div>
   <div class="ai-grid">
     <div class="ai-row glass">
@@ -324,33 +351,6 @@ footer{padding:40px 0 40px;font-size:12.5px;color:var(--ink-3);text-align:center
     </div>
   </div>
   <p class="note">估算：每案以一條主要流程計，2–3 週以 10–15 個工作天計，每案省 8–12 個工作天 × 7 案。</p>
-  <div class="fsec" id="flow-format">
-    <div class="fsec-head"><h3>建立系統化的動態 Flow 格式</h3><p>取代滿版箭頭的靜態流程圖，AiMesh Diagnostic、QIS、Floor Plan Web、Site Manager 共用。</p></div>
-    <div class="fcmp">
-      <div class="fbox glass old">
-        <div class="lab"><span>過去｜Figma 靜態 UE Flow</span><span class="pill warn">AiMesh Diagnostic</span></div>
-        <div class="shot"><img src="{{flow-figma}}" alt="AiMesh Diagnostic 的 Figma 靜態流程，頁面之間有大量交錯箭頭"></div>
-        <ul>
-          <li>箭頭交錯，難看出正確路徑</li>
-          <li>多情境要複製多張圖，頁碼手動維護易出錯</li>
-        </ul>
-      </div>
-      <div class="fbox glass new">
-        <div class="lab"><span>現在｜Claude 動態 Flow 格式</span><span class="pill ok">可直接操作</span></div>
-        <div class="shot"><img src="{{flow-demo}}" alt="AiMesh Diagnostic 動態原型：上方頁碼選單與說明，右下流程判斷面板"></div>
-        <ul>
-          <li>頁碼選單一點就跳到該頁</li>
-          <li>同一頁切換情境，頁碼與規格一一對應</li>
-        </ul>
-      </div>
-    </div>
-    <div class="ffeat">
-      <div class="ff glass"><span class="ic">1_020</span><b>頁面編號</b><span>依流程分段編碼，PM、RD 用同一套頁碼溝通</span></div>
-      <div class="ff glass"><span class="ic">跳轉</span><b>快速查看各頁</b><span>一鍵跳到任一頁，評審不用從頭點</span></div>
-      <div class="ff glass"><span class="ic">判斷</span><b>同頁多情境</b><span>選一下就走不同分支，不必重畫</span></div>
-      <div class="ff glass"><span class="ic">說明</span><b>每頁自帶說明</b><span>說明列寫清楚這一頁的行為</span></div>
-    </div>
-  </div>
 </section>
 
 <!-- ===== 2. OKR ===== -->
